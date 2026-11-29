@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1 — 2026-11-29
+
+### Changed
+
+- The larger of the two current steps in `current_lsb_for` is `math.max` where it was a variable and a comparison. No signature or answer changed.
+- The toolchain floor is 0.26.3, the release that has these calls.
+
 ## 0.2.0 — 2026-11-24
 
 The register reads and writes, and the bus set-up, are devices-nv's `RegPort` and `wiring_*` functions, and `Ina226Port` is smaller by them.  The release depends on devices-nv 0.4.1.

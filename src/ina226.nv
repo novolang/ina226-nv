@@ -421,11 +421,9 @@ pub fn cal_for(shunt_micro_ohm: Int, current_lsb_ua: Int) -> Int
 pub fn current_lsb_for(shunt_micro_ohm: Int, max_ua: Int) -> Int
     if shunt_micro_ohm <= 0 or max_ua <= 0
         return 0
-    var lsb = (max_ua + 32767) / 32768
+    let lsb = (max_ua + 32767) / 32768
     let fit = (CAL_NUM + CAL_MAX * shunt_micro_ohm - 1) / (CAL_MAX * shunt_micro_ohm)
-    if lsb < fit
-        lsb = fit
-    lsb
+    math.max(lsb, fit)
 
 // The calibration for a shunt and the largest current the program expects:
 // `cal` and the current step it was computed for, or a `cal` of 0 when the

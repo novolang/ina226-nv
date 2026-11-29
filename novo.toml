@@ -1,6 +1,6 @@
 [package]
 name        = "ina226-nv"
-version     = "0.2.0"
+version     = "0.2.1"
 description = "A driver for Texas Instruments' INA226 current, voltage and power monitor on an I2C bus: the configuration (averaging, conversion times, mode), the calibration register from the shunt resistance and the data sheet's formula, the shunt voltage, bus voltage, current and power with their steps, the alert function and limit, and the manufacturer and die ID check, as devices-nv's CurrentMonitor and Identifiable."
 license     = "Apache-2.0"
 stability   = "experimental"
@@ -9,7 +9,7 @@ layer       = "host"
 tags        = ["ina226", "ina219", "current", "power", "voltage", "monitor", "shunt", "i2c", "sensor", "nrf52840-dk", "nrf54lm20-dk"]
 repository  = "https://github.com/novolang/ina226-nv"
 maintainers = ["novo-lang"]
-novo        = ">= 0.24.0"
+novo        = ">= 0.26.3"
 
 # Every module of the package checks at the embedded tier, so a program
 # of any tier, embedded, rt or system, may call it.
